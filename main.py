@@ -1,5 +1,5 @@
 import random
-n = random.randint(1, 100)
+n = random.randint(1, 200)
 a = -1
 guessess = 1
 while (a != n):
